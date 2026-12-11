@@ -15,6 +15,7 @@ A modern, high-performance corporate and B2B web application for Yousafzai Agri 
 
 ## 🛠️ Technology Stack
 
+
 **Frontend:**
 - React.js (via Vite)
 - Zustand (State Management)
